@@ -1,6 +1,6 @@
 # 📡 TelcoGuard: Prediksi Churn Pelanggan Telekomunikasi dengan Machine Learning & Agen AI Retensi
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](GANTI_DENGAN_LINK_COLAB)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1BkRPWxhnpuGDM1sORi80YMCa3qcSvI0-?usp=sharing)
 
 Proyek tutorial untuk memprediksi pelanggan operator telekomunikasi yang berisiko berhenti berlangganan (*churn*), lalu mengubah hasil prediksi menjadi rekomendasi retensi dengan **Gemini** dan **Google Agent Development Kit (ADK)**.
 
